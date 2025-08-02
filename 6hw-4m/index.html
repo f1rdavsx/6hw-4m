@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter-container">
+        <h1>Конвертер валют</h1>
+        
+        <div class="input-group">
+            <input type="number" id="amount" placeholder="Сумма" value="100">
+            <select id="fromCurrency">
+                <option value="USD">USD - Доллар США</option>
+                <option value="EUR">EUR - Евро</option>
+                <option value="GBP">GBP - Фунт стерлингов</option>
+                <option value="RUB" selected>RUB - Российский рубль</option>
+            </select>
+        </div>
+        
+        <div class="swap-btn">⇅</div>
+        
+        <div class="input-group">
+            <input type="number" id="convertedAmount" placeholder="Результат" readonly>
+            <select id="toCurrency">
+                <option value="USD" selected>USD - Доллар США</option>
+                <option value="EUR">EUR - Евро</option>
+                <option value="GBP">GBP - Фунт стерлингов</option>
+                <option value="RUB">RUB - Российский рубль</option>
+            </select>
+        </div>
+        
+        <div class="rate-info">
+            Курс: 1 RUB = 0.011 USD
+        </div>
+        
+        <button class="convert-btn">Конвертировать</button>
+        
+        <div class="history">
+            <h3>История конвертаций</h3>
+            <ul class="history-list">
+                <li>100 RUB = 1.10 USD — 01.08.2023, 12:30</li>
+                <li>50 RUB = 0.55 USD — 01.08.2023, 12:25</li>
+                <li>200 RUB = 2.20 USD — 01.08.2023, 12:20</li>
+            </ul>
+            <button class="clear-btn">Очистить историю</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
